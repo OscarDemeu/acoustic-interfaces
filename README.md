@@ -59,6 +59,7 @@ uv run pytest                        # run the tests
 
 ## References
 
+- Jensen *et al*., *[Computational Ocean Acoustics](https://link.springer.com/book/10.1007/978-1-4419-8678-8)*, Springer, 2011.
 - B. Banerjee, *An Introduction to Metamaterials and Waves in Composites*, CRC Press, 2011.
 - T. L. Szabo, *Diagnostic Ultrasound Imaging: Inside Out*, Academic Press, 2004.
 - R. T. Shuey, "A simplification of the Zoeppritz equations", *Geophysics* 50, 609–614, 1985.
