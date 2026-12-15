@@ -66,7 +66,7 @@ uv run pytest                        # run the tests
 
 ## Authors
 
-Oscar Demeulenaere and Athanasios G. Athanassiadis
+Oscar Demeulenaere and [Athanasios G. Athanassiadis](https://github.com/thanasi)
 
 ## Licence
 
