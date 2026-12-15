@@ -1,0 +1,26 @@
+[project]
+name = "acoustic-interfaces"
+version = "0.1.0"
+description = "Reflection and transmission coefficients of plane acoustic waves at fluid/fluid and fluid/solid interfaces"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Oscar Demeulenaere" },
+    { name = "Athanasios G. Athanassiadis" },
+]
+dependencies = ["numpy", "matplotlib"]
+
+[dependency-groups]
+dev = ["pytest", "jupyter"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["materials", "reflection"]
+
+[tool.pytest.ini_options]
+testpaths = ["test"]
